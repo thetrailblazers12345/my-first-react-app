@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+.intro {
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap: 10px;
+    margin-top:30px;
+}
+.profile {
+width:200px;
+height:200px;
+border-radius:50%;
+object-fit:cover;
+margin-left:100px;
+margin-top:30px;
+}
+
+body {
+    background-color:black;
+    color:white;
+}
+
+.title {
+    margin-top:20px;
+    font-size:48px;
+    text-align:center;
+}
+
+.subtitle {
+    font-size:24px;
+    margin-left:5px;
+    margin-top:5px;
+    text-align:center;
+    color:red;
+}
+
+.about { 
+    margin-top:20px;
+    padding:20px;
+}
+
+.section-title {
+    font-size:medium;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+ .skills-title {
+    font-size:medium;
+    font-weight:bold;
+    margin-bottom:10px;
+    margin-left:20px;
+    margin-top:100px;
+ }
+.skills-container {
+    display:flex;
+}
+.card {
+    padding:20px;
+    margin:20px;
+    border-radius:10px;
+    width:150px;
+}
+
+.card h3{ 
+    font-weight:bold;
+}
+
+.button {
+    padding:10px;
+   margin-left:15px;
+    background-color:yellow;
+    color:black;
+    border-radius:20px;
+    text-align:center;
+    font-size:12px;
+    margin-top:20px;
+    cursor:pointer;
+    }
+
+.html-card {
+    background-color:purple;
+    color:black;
+}
+
+.css-card {
+    background-color:blue;
+    color:black;
+}
+
+.javascript-card {
+    background-color:green;
+    color:black;
+}
+
+.hobbies-title {
+    font-size:medium;
+    font-weight:bold;
+    margin-bottom:10px;
+    margin-left:20px;
+    margin-top:100px;
+}
+
+.hobbies-container {
+    display:flex;
+}
+
+.reading-card {
+    background-color:orange;
+    color:black;
+    width:200px;
+}
+
+.editing-card {
+    background-color:teal;
+    color:black;
+    width:200px;
+}
+
+.photography-card {
+    background-color:gray;
+    color:black;
+    width:200px;
+}
+
+footer {
+    text-align:center;
+    margin-top:200px;
+    padding:10px;
+    border-top: 1px solid #ccc;
+}
+
